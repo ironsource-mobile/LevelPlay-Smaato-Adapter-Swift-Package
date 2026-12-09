@@ -3,12 +3,12 @@ import PackageDescription
 
 let package = Package(
   name: "LevelPlay-Smaato-Adapter-Swift-Package",
-  platforms: [.iOS(.v15)],
+  platforms: [.iOS(.v12)],
   products: [
     .library(name: "SmaatoAdapter", targets: ["SmaatoAdapter"]),
   ],
   dependencies: [
-    .package(url: "https://github.com/vervegroup/Smaato-ios-sdk-standalone", exact: "23.2.3"),
+    .package(url: "https://github.com/vervegroup/Smaato-ios-sdk-standalone", exact: "23.3.0"),
     .package(url: "https://github.com/ironsource-mobile/LevelPlay-Swift-Package", "9.0.0"..<"10.0.0"),
   ],
   targets: [
@@ -22,8 +22,8 @@ let package = Package(
     ),
     .binaryTarget(
       name: "SmaatoAdapterSDK",
-      url: "https://raw.githubusercontent.com/ironsource-mobile/iOS-adapters/master/smaato-adapter/5.7.0/ISSmaatoAdapter5.7.0.zip",
-      checksum: "c2c8a569405025e9dec30570d7354c1e79f3ceac339f3e9c3e2a6b35863019d2"
+      url: "https://raw.githubusercontent.com/ironsource-mobile/iOS-adapters/master/smaato-adapter/5.8.0/ISSmaatoAdapter5.8.0.zip",
+      checksum: "68be70c27941c4795f3aa75d56124f62bd19a99ed8be09bfab41a035006c52da"
     )
   ]
 )
